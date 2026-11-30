@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../thinair_icon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>SimpleGit Support</title>
+</head>
+<body>
+<main>
+    <header>
+        <h1>SimpleGit</h1>
+    </header>
+    <p class="lede">A small git client for iPhone that keeps a notes vault in sync over SSH.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, bugs or ideas: email <a href="mailto:gurre123@gmail.com?subject=SimpleGit">gurre123@gmail.com</a>.
+       Please include your iOS version and, if something failed, the error message shown in the app.</p>
+
+    <h2>Getting started</h2>
+    <ol>
+        <li><strong>SSH Keys</strong> tab → <strong>Create New Key</strong> → <strong>Copy &amp; Add to GitHub…</strong>,
+            paste the key on GitHub, then tap <strong>Test with GitHub</strong>.</li>
+        <li><strong>Repos</strong> tab → <strong>Clone Repository</strong> → enter
+            <code>git@github.com:you/notes.git</code> → <em>A folder I choose</em> → pick
+            <strong>On My iPhone › Obsidian</strong>.</li>
+        <li>Open your notes app. The cloned folder shows up as a vault.</li>
+        <li>Tap <strong>Sync</strong> in SimpleGit before and after editing. Sync commits your changes,
+            pulls, and pushes.</li>
+    </ol>
+
+    <h2>Questions</h2>
+
+    <h3>Which kind of key should I create?</h3>
+    <p><strong>Ed25519</strong> keys are stored in the Keychain and can be exported as a backup.
+       <strong>Secure Enclave</strong> keys never leave the phone and can require Face ID for each use,
+       but can't be exported. If you lose the phone, remove the key on GitHub and create a new one.</p>
+
+    <h3>Can I use a key I already have?</h3>
+    <p>Yes: <strong>SSH Keys</strong> → <strong>Import Existing Key</strong>. OpenSSH Ed25519, RSA and ECDSA keys work,
+       including passphrase-protected ones.</p>
+
+    <h3>Sync says there is a conflict. What happened?</h3>
+    <p>The same file changed on this phone and somewhere else. SimpleGit stops the pull and leaves your files
+       untouched. Resolve the conflict on a computer and push, then Sync again.</p>
+
+    <h3>My notes app's layout files keep conflicting.</h3>
+    <p>Add them to the vault's <code>.gitignore</code> (Repo › <strong>.gitignore</strong> in SimpleGit). For Obsidian:</p>
+    <pre><code>.obsidian/workspace.json
+.obsidian/workspace-mobile.json</code></pre>
+
+    <h3>Can I sync automatically?</h3>
+    <p>Yes, with the Shortcuts app. SimpleGit adds <strong>Pull Repository</strong> and <strong>Sync Repository</strong>
+       actions. Create a personal automation that runs them when your notes app opens or closes.</p>
+
+    <h3>Does it work with HTTPS remotes?</h3>
+    <p>Not yet. Only SSH remotes such as <code>git@github.com:…</code> are supported.</p>
+
+    <nav>
+        <a href="privacy.html">Privacy Policy</a> · <a href="../">Thinair Studios</a>
+    </nav>
+</main>
+</body>
+</html>
