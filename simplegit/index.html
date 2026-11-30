@@ -42,8 +42,10 @@
        including passphrase-protected ones.</p>
 
     <h3>Sync says there is a conflict. What happened?</h3>
-    <p>The same file changed on this phone and somewhere else. SimpleGit stops the pull and leaves your files
-       untouched. Resolve the conflict on a computer and push, then Sync again.</p>
+    <p>The same file changed on this phone and somewhere else. SimpleGit lists the conflicting files and
+       changes nothing until you choose. For each file, pick <strong>This iPhone</strong> or <strong>Remote</strong>,
+       then tap <strong>Keep These &amp; Sync</strong>. To combine both versions instead, resolve the conflict on a
+       computer and push, then Sync again.</p>
 
     <h3>My notes app's layout files keep conflicting.</h3>
     <p>Add them to the vault's <code>.gitignore</code> (Repo › <strong>.gitignore</strong> in SimpleGit). For Obsidian:</p>
